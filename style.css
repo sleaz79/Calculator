@@ -1,0 +1,58 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+
+  border: 1px solid black;
+}
+.container {
+  height: 80%;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  min-width: 60px;
+  margin: 9px 12px;
+  border: none;
+  border-radius: 34px;
+}
+.allRows {
+  width: 363px;
+
+  height: 87px;
+
+  display: flex;
+
+  justify-content: center;
+}
+
+#input {
+  border-radius: 10px;
+  height: 59px;
+  width: 90%;
+border: 2px solid black;
+display:flex;
+background-color: beige;
+text-align: end;
+font-size: larger;
+
+}
+
+.all {
+  padding-top: 32px;
+  border-radius: 45px;
+  background-color: rgba(14, 11, 11, 0.527);
+  border: 2px solid black;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
